@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gift Quest</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="game"></div>
+
+  <!-- Dialogue box (drawn as HTML on top of the game, styled in css/style.css) -->
+  <div id="dialogue" hidden>
+    <div id="dialogue-portrait"></div>
+    <div id="dialogue-body">
+      <div id="dialogue-name"></div>
+      <div id="dialogue-text"></div>
+    </div>
+    <div id="dialogue-next">▼</div>
+  </div>
+
+  <!-- Phrase box for spell-locked doors (src/systems/PhraseInput.js) -->
+  <div id="phrase" hidden>
+    <div id="phrase-prompt"></div>
+    <input id="phrase-input" type="text" autocomplete="off" spellcheck="false" maxlength="60">
+    <div id="phrase-hint">Enter to speak &middot; Esc to step away</div>
+  </div>
+
+  <!-- Fill-in-the-blank quiz question (src/systems/QuizBox.js) -->
+  <div id="quiz" hidden>
+    <div id="quiz-row">
+      <img id="quiz-image" alt="" hidden>
+      <div>
+        <div id="quiz-title"></div>
+        <div id="quiz-ask"></div>
+        <div id="quiz-clue"></div>
+      </div>
+    </div>
+    <div id="quiz-hint">Type your answer &middot; Enter to speak it &middot; Esc to step away</div>
+  </div>
+
+  <!-- Opening the gift at the end (src/systems/GiftBox.js) -->
+  <div id="gift" hidden>
+    <div id="gift-box"><div id="gift-lid"></div><div id="gift-base"></div></div>
+    <div id="gift-inside">
+      <img id="gift-picture" alt="">
+      <div id="gift-text"></div>
+    </div>
+    <div id="gift-light"></div>
+    <div id="gift-hint">Press Space</div>
+  </div>
+
+  <!-- Handwritten note close-up (src/systems/Note.js) -->
+  <div id="note" hidden>
+    <div id="note-paper"><div id="note-text"></div></div>
+    <div id="note-hint">Space to put it down</div>
+  </div>
+
+  <!-- Order matters: library, then settings and data, then game code, then main.js last -->
+  <script src="lib/phaser.min.js"></script>
+  <script src="src/config.js"></script>
+  <script src="src/data/characters.js"></script>
+  <script src="src/data/dialogue.js"></script>
+  <script src="src/data/cutscenes.js"></script>
+  <script src="src/data/puzzles.js"></script>
+  <script src="src/data/quests.js"></script>
+  <script src="src/data/quiz.js"></script>
+  <script src="src/data/villagers.js"></script>
+  <script src="src/data/exits.js"></script>
+  <script src="src/data/animals.js"></script>
+  <script src="src/data/animated_props.js"></script>
+  <script src="src/systems/GameState.js"></script>
+  <script src="src/systems/Dialogue.js"></script>
+  <script src="src/systems/Cutscene.js"></script>
+  <script src="src/systems/PhraseInput.js"></script>
+  <script src="src/systems/QuizBox.js"></script>
+  <script src="src/systems/Note.js"></script>
+  <script src="src/systems/GiftBox.js"></script>
+  <script src="src/objects/Player.js"></script>
+  <script src="src/objects/Npc.js"></script>
+  <script src="src/objects/Follower.js"></script>
+  <script src="src/systems/ReindeerQuest.js"></script>
+  <script src="src/systems/TowerQuiz.js"></script>
+  <script src="src/scenes/BootScene.js"></script>
+  <script src="src/scenes/TitleScene.js"></script>
+  <script src="src/scenes/EndScene.js"></script>
+  <script src="src/scenes/WorldScene.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>

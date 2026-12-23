@@ -1,0 +1,15 @@
+const ANIMALS = {
+  "assets/props/animals/chicken_baby_chicken_blonde.png": {"sheet": "assets/animals/chicken_baby_chicken_blonde.png", "frames": [[3, 5], [19, 5], [35, 5], [51, 5]], "w": 10, "h": 11, "dx": 0, "dxFlipped": 0, "dy": 0, "fps": 6},
+  "assets/props/animals/chicken_chicken_brown_white.png": {"sheet": "assets/animals/chicken_chicken_brown_white.png", "frames": [[1, 0], [17, 0], [33, 0], [49, 0]], "w": 14, "h": 16, "dx": 0, "dxFlipped": 0, "dy": 0, "fps": 6},
+  "assets/props/animals/cow_baby_cow_black.png": {"sheet": "assets/animals/cow_baby_cow_black.png", "frames": [[4, 15], [36, 15], [68, 15], [100, 15]], "w": 21, "h": 17, "dx": 0, "dxFlipped": 1, "dy": 0, "fps": 6},
+  "assets/props/animals/cow_female_cow_brown.png": {"sheet": "assets/animals/cow_female_cow_brown.png", "frames": [[3, 13], [35, 13], [67, 13], [99, 13]], "w": 22, "h": 19, "dx": 0, "dxFlipped": 0, "dy": 0, "fps": 6},
+  "assets/props/animals/snail_black.png": {"sheet": "assets/animals/snail_black.png", "frames": [[0, 3], [16, 3], [32, 3], [48, 3]], "w": 16, "h": 13, "dx": 1, "dxFlipped": 1, "dy": 1, "fps": 6},
+  "assets/props/animals/capybara_brown_capybara.png": {"sheet": "assets/animals/capybara_brown_capybara.png", "frames": [[6, 13], [38, 13], [70, 13], [102, 13]], "w": 17, "h": 17, "dx": 0, "dxFlipped": 0, "dy": 0, "fps": 6},
+  "assets/props/animals/crow_crow.png": {"sheet": "assets/animals/crow_crow.png", "frames": [[6, 18], [38, 18], [70, 18], [102, 18], [134, 18]], "w": 19, "h": 14, "dx": 4, "dxFlipped": 0, "dy": 1, "fps": 6},
+  "assets/props/animals/deer_female.png": {"sheet": "assets/animals/deer_female.png", "frames": [[5, 11], [37, 11]], "w": 19, "h": 20, "dx": 0, "dxFlipped": 0, "dy": 0, "fps": 3},
+  "assets/props/animals/deer_male.png": {"sheet": "assets/animals/deer_male.png", "frames": [[4, 10], [36, 10]], "w": 20, "h": 21, "dx": 0, "dxFlipped": 0, "dy": 0, "fps": 3},
+  "assets/props/animals/penguin_penguin.png": {"sheet": "assets/animals/penguin_penguin.png", "frames": [[1, 3], [17, 3], [33, 3], [49, 3]], "w": 15, "h": 13, "dx": 0, "dxFlipped": 0, "dy": 0, "fps": 6},
+  "assets/props/animals/rabbit_rabbit_full_white.png": {"sheet": "assets/animals/rabbit_rabbit_full_white.png", "frames": [[1, 3], [17, 3], [33, 3], [49, 3]], "w": 13, "h": 13, "dx": 0, "dxFlipped": 0, "dy": 0, "fps": 6},
+  "assets/props/animals/cats_1_black.png": {"sheet": "assets/animals/cats_1_black.png", "frames": [[7, 18], [39, 18], [71, 18], [103, 18]], "w": 17, "h": 11, "dx": 0, "dxFlipped": 1, "dy": 0, "fps": 6},
+  "assets/props/animals/dogs_9_2.png": {"sheet": "assets/animals/dogs_9_2.png", "frames": [[8, 11], [40, 11], [72, 11], [104, 11]], "w": 19, "h": 18, "dx": 0, "dxFlipped": 0, "dy": 0, "fps": 6},
+};
